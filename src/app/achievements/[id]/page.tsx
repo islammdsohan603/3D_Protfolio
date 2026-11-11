@@ -1,3 +1,4 @@
+
 import React from "react";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -13,6 +14,7 @@ import {
   Layers,
   FileBadge,
 } from "lucide-react";
+
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import AchievementDetailCanvas from "./AchievementDetailCanvas";
@@ -37,41 +39,62 @@ export interface AchievementDetailData {
   milestones: string[];
   metrics: { label: string; value: string }[];
 }
+export interface AchievementDetailData {
+  id: string;
+  title: string;
+  subtitle: string;
+  organization: string;
+  batch: string;
+  credentialId?: string;
+  issueDate: string;
+  validity: string;
+  badgeLabel: string;
+  gradient: string;
+  image: string;
+  description: string;
+  verificationUrl: string;
+  variant: "cyan-violet" | "indigo-emerald" | "amber-cyan";
+  scope: string[];
+  milestones: string[];
+  metrics: { label: string; value: string }[];
+}
 
 const ACHIEVEMENTS_MAP: Record<string, AchievementDetailData> = {
   blackbelt: {
     id: "blackbelt",
     title: "Programming Hero BLACKBELT Developer",
-    subtitle: "Top-Tier Honor for Technical Mastery, Architectural Excellence & Rapid Execution",
+    subtitle:
+      "Top-Tier Honor for Technical Mastery, Architectural Excellence & Rapid Execution",
     organization: "Programming Hero",
     batch: "Batch 13",
     credentialId: "PH-B13-BLACKBELT-SOHAN",
     issueDate: "October 2024",
     validity: "Valid Till Oct 2026 (Lifetime Status)",
     badgeLabel: "Blackbelt Developer",
-    gradient: "bg-gradient-to-r from-amber-400 via-orange-400 to-yellow-300",
+    gradient:
+      "bg-gradient-to-r from-amber-400 via-orange-400 to-yellow-300",
     image: "/blackbelt.png",
     verificationUrl: "https://web.programming-hero.com",
     variant: "amber-cyan",
     description:
-      "Awarded the prestigious BLACKBELT title by Programming Hero for achieving top-tier scores, exceptional code quality, rapid problem solving, and building complex end-to-end full-stack applications in Batch 13. Recognized for engineering resilience, clean code architecture, and high-performance execution across modern web technologies.",
+      "Awarded the prestigious BLACKBELT title by Programming Hero for achieving top-tier scores, exceptional code quality, rapid problem solving, and building complex end-to-end full-stack applications.",
     scope: [
-      "React.js 19 Architecture",
-      "Next.js App Router & Server Actions",
-      "TypeScript Strict Typing",
-      "Node.js & Express.js REST APIs",
-      "MongoDB Data Modeling & Indexing",
-      "System Architecture & Security",
-      "AI Workflows & LLM Integration",
-      "Tailwind CSS & Framer Motion",
-      "JWT & OAuth 2.0 Security",
-      "Vercel Cloud CI/CD Pipelines",
+      "React.js Architecture",
+      "Next.js App Router",
+      "TypeScript",
+      "Node.js & Express.js",
+      "MongoDB",
+      "System Architecture",
+      "AI Integration",
+      "Tailwind CSS",
+      "JWT & OAuth",
+      "CI/CD Deployment",
     ],
     milestones: [
-      "Attained top-tier class percentile rank in Batch 13",
-      "Consistent 100/100 scores in consecutive full-stack milestone sprints",
-      "Architected complex enterprise-grade SaaS web applications from scratch",
-      "Exemplary performance in algorithmic problem solving and system debugging",
+      "Achieved top-tier performance in Batch 13",
+      "Consistent high scores in full-stack milestones",
+      "Built complex full-stack applications",
+      "Demonstrated strong problem-solving skills",
     ],
     metrics: [
       { label: "Recognition", value: "BLACKBELT" },
@@ -80,6 +103,7 @@ const ACHIEVEMENTS_MAP: Record<string, AchievementDetailData> = {
       { label: "Status", value: "Verified Active" },
     ],
   },
+
   certificate: {
     id: "certificate",
     title: "Certificate of Completion with Excellence",
@@ -90,29 +114,30 @@ const ACHIEVEMENTS_MAP: Record<string, AchievementDetailData> = {
     issueDate: "September 2024",
     validity: "Official Verified Certificate",
     badgeLabel: "Top Graduate / Excellence",
-    gradient: "bg-gradient-to-r from-cyan-400 via-sky-400 to-purple-400",
+    gradient:
+      "bg-gradient-to-r from-cyan-400 via-sky-400 to-purple-400",
     image: "/cartificat.png",
     verificationUrl: "https://web.programming-hero.com",
     variant: "cyan-violet",
     description:
-      "Completed the rigorous, comprehensive web engineering program with top-tier distinction (Credential ID: WEB13-0641). Spanning comprehensive fundamentals to modern full-stack web stacks: semantic HTML5, modern CSS3/Tailwind, JavaScript ES6+, React, Next.js App Router, Node.js server architectures, MongoDB data pipelines, authentication systems, and production cloud deployments.",
+      "Completed the comprehensive web development program covering frontend and backend development, authentication, database management, and production deployment.",
     scope: [
-      "HTML5 Semantic Standards",
-      "Tailwind CSS & Responsive Layouts",
-      "JavaScript ES6+ Asynchronous Core",
-      "React.js & Custom Hooks",
-      "Next.js App Router & SSR",
-      "Node.js & Express RESTful APIs",
-      "MongoDB Atlas Aggregations",
-      "JWT Authentication & Session Security",
-      "Payment Gateway Integrations",
-      "Vercel & Cloud CI/CD Deployments",
+      "HTML5",
+      "CSS3",
+      "JavaScript ES6+",
+      "React.js",
+      "Next.js",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "JWT Authentication",
+      "Vercel Deployment",
     ],
     milestones: [
-      "Successfully delivered 12+ production-ready milestone web projects",
-      "Passed all rigorous peer code reviews and architectural defenses",
-      "Mastered full-stack authentication, database modeling, and real-time state",
-      "Officially credentialed under verified certificate ID: WEB13-0641",
+      "Completed the Programming Hero Web Development Course",
+      "Delivered multiple milestone projects",
+      "Learned full-stack development",
+      "Successfully earned the completion certificate",
     ],
     metrics: [
       { label: "Credential ID", value: "WEB13-0641" },
@@ -121,39 +146,54 @@ const ACHIEVEMENTS_MAP: Record<string, AchievementDetailData> = {
       { label: "Status", value: "Verified Official" },
     ],
   },
+
+  "programming-hero-level-2": {
+    id: "programming-hero-level-2",
+    title: "Programming Hero Level 2",
+    subtitle:
+      "Advancing Software Engineering Skills Through Structured Learning & Practical Development",
+    organization: "Programming Hero",
+    batch: "Level 2",
+    issueDate: "November 2026",
+    validity: "Currently Enrolled",
+    badgeLabel: "Level 2 Student",
+    gradient:
+      "bg-gradient-to-r from-cyan-400 via-blue-500 to-violet-500",
+    image: "https://i.ibb.co.com/p6248HX9/Software-Engnear.png",
+    verificationUrl: "https://next.programming-hero.com/",
+    variant: "indigo-emerald",
+    description:
+      "I am excited to announce that I have enrolled in Programming Hero Level 2. This marks another important step in my journey toward becoming a skilled Software Engineer. I am committed to strengthening my programming knowledge, improving my problem-solving abilities, and growing through continuous learning and practical development.",
+    scope: [
+      "Advanced Software Engineering",
+      "Problem Solving",
+      "Practical Development",
+      "Technical Skill Development",
+      "Continuous Learning",
+    ],
+    milestones: [
+      "Successfully enrolled in Programming Hero Level 2",
+      "Continuing my journey toward becoming a Software Engineer",
+      "Committed to improving technical and problem-solving skills",
+    ],
+    metrics: [
+      { label: "Organization", value: "Programming Hero" },
+      { label: "Program", value: "Level 2" },
+      { label: "Learning Status", value: "Enrolled" },
+      { label: "Journey", value: "In Progress" },
+    ],
+  },
 };
 
-// Aliases for route flexibility
-ACHIEVEMENTS_MAP["blackbelt-dev"] = ACHIEVEMENTS_MAP["blackbelt"];
-ACHIEVEMENTS_MAP["completion-excellence"] = ACHIEVEMENTS_MAP["certificate"];
+// Backward-compatible route aliases
+ACHIEVEMENTS_MAP["blackbelt-dev"] = ACHIEVEMENTS_MAP.blackbelt;
+ACHIEVEMENTS_MAP["completion-excellence"] =
+  ACHIEVEMENTS_MAP.certificate;
 
 export async function generateStaticParams() {
-  return [
-    { id: "blackbelt" },
-    { id: "certificate" },
-    { id: "blackbelt-dev" },
-    { id: "completion-excellence" },
-  ];
-}
-
-export async function generateMetadata({
-  params,
-}: {
-  params: Promise<{ id: string }>;
-}) {
-  const resolvedParams = await params;
-  const achievement = ACHIEVEMENTS_MAP[resolvedParams.id];
-
-  if (!achievement) {
-    return {
-      title: "Achievement Details | MD. SOHAN",
-    };
-  }
-
-  return {
-    title: `${achievement.title} | Verified Credential | MD. SOHAN`,
-    description: achievement.description,
-  };
+  return Object.keys(ACHIEVEMENTS_MAP).map((id) => ({
+    id,
+  }));
 }
 
 export default async function AchievementDetailPage({
@@ -161,89 +201,91 @@ export default async function AchievementDetailPage({
 }: {
   params: Promise<{ id: string }>;
 }) {
-  const resolvedParams = await params;
-  const achievement = ACHIEVEMENTS_MAP[resolvedParams.id];
+  const { id } = await params;
+
+  const achievement = ACHIEVEMENTS_MAP[id];
 
   if (!achievement) {
     notFound();
   }
 
+  const isEnrollment = id === "programming-hero-level-2";
+
   return (
-    <main className="relative min-h-screen bg-slate-100 dark:bg-[#08090a] text-slate-900 dark:text-zinc-100 overflow-hidden selection:bg-cyan-500 selection:text-black transition-colors duration-300">
-      {/* 3D Contextual Ambient Particle Canvas */}
+    <main className="relative min-h-screen overflow-hidden bg-slate-100 text-slate-900 transition-colors duration-300 dark:bg-[#08090a] dark:text-zinc-100">
       <AchievementDetailCanvas variant={achievement.variant} />
 
-      {/* Sci-Fi Grid Overlay */}
-      <div className="fixed inset-0 bg-[linear-gradient(to_right,#0000000a_1px,transparent_1px),linear-gradient(to_bottom,#0000000a_1px,transparent_1px)] dark:bg-[linear-gradient(to_right,#1f293710_1px,transparent_1px),linear-gradient(to_bottom,#1f293710_1px,transparent_1px)] bg-[size:4rem_4rem] [mask-image:radial-gradient(ellipse_60%_50%_at_50%_0%,#000_70%,transparent_100%)] pointer-events-none z-0" />
+      {/* Background Grid */}
+      <div className="pointer-events-none fixed inset-0 z-0 bg-[linear-gradient(to_right,#0000000a_1px,transparent_1px),linear-gradient(to_bottom,#0000000a_1px,transparent_1px)] bg-[size:4rem_4rem] dark:bg-[linear-gradient(to_right,#1f293710_1px,transparent_1px),linear-gradient(to_bottom,#1f293710_1px,transparent_1px)]" />
 
-      {/* Navigation Bar */}
       <Navbar />
 
-      <div className="relative z-10 w-11/12 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-28 sm:pt-32 md:pt-36 pb-16 md:pb-24">
-        {/* Breadcrumb / Back Navigation */}
+      <div className="relative z-10 mx-auto w-11/12 max-w-7xl px-4 pb-16 pt-28 sm:px-6 sm:pt-32 md:px-8 md:pt-36 md:pb-24">
+
+        {/* Back Navigation */}
         <div className="mb-8">
           <Link
             href="/#achievements"
-            className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-white/90 dark:bg-zinc-950/80 border border-slate-200/90 dark:border-zinc-800/80 hover:border-amber-400 dark:hover:border-cyan-400 text-slate-700 dark:text-zinc-300 hover:text-slate-900 dark:hover:text-white text-xs sm:text-sm font-mono transition-all group shadow-xs backdrop-blur-xl"
+            className="group inline-flex items-center gap-2 rounded-xl border border-slate-200 bg-white/90 px-4 py-2 text-xs font-mono text-slate-700 shadow-sm transition-all hover:border-cyan-400 hover:text-slate-900 dark:border-zinc-800 dark:bg-zinc-950/80 dark:text-zinc-300 dark:hover:text-white sm:text-sm"
           >
-            <ArrowLeft className="w-4 h-4 text-amber-600 dark:text-cyan-400 group-hover:-translate-x-1 transition-transform" />
-            <span>Back to Achievements Showcase</span>
+            <ArrowLeft className="h-4 w-4 text-cyan-500 transition-transform group-hover:-translate-x-1" />
+            Back to Achievements Showcase
           </Link>
         </div>
 
-        {/* Top Header Banner Card */}
-        <div className="relative bg-zinc-950/80 backdrop-blur-xl rounded-3xl border border-zinc-800/80 p-6 sm:p-10 mb-10 shadow-2xl text-white overflow-hidden">
-          {/* Subtle Ambient Radial Glow */}
-          <div className="absolute -top-24 -right-24 w-96 h-96 bg-gradient-to-br from-amber-500/10 via-cyan-500/10 to-transparent blur-3xl pointer-events-none" />
+        {/* Header */}
+        <section className="relative mb-10 overflow-hidden rounded-3xl border border-zinc-800/80 bg-zinc-950/80 p-6 text-white shadow-2xl backdrop-blur-xl sm:p-10">
+          <div className="pointer-events-none absolute -right-24 -top-24 h-96 w-96 bg-gradient-to-br from-amber-500/10 via-cyan-500/10 to-transparent blur-3xl" />
 
           <div className="relative z-10">
-            <div className="flex flex-wrap items-center justify-between gap-4 mb-5">
-              <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amber-500/10 border border-amber-500/30 text-amber-400 text-xs font-mono">
-                <Terminal className="w-3.5 h-3.5 text-amber-400" />
-                <span>OFFICIAL VERIFIED CREDENTIAL CASE STUDY</span>
+            <div className="mb-5 flex flex-wrap items-center justify-between gap-4">
+              <div className="inline-flex items-center gap-2 rounded-full border border-cyan-500/30 bg-cyan-500/10 px-3.5 py-1.5 text-xs font-mono text-cyan-400">
+                <Terminal className="h-3.5 w-3.5" />
+                {isEnrollment
+                  ? "CURRENT LEARNING JOURNEY"
+                  : "OFFICIAL CREDENTIAL SHOWCASE"}
               </div>
 
-              <div className="flex items-center gap-3">
-                <a
-                  href={achievement.verificationUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="px-4 py-2 rounded-xl bg-zinc-900/90 hover:bg-zinc-800 border border-zinc-700/80 hover:border-cyan-400 text-zinc-200 hover:text-white text-xs font-mono font-semibold transition-all flex items-center gap-2 shadow-md cursor-pointer"
-                >
-                  <ExternalLink className="w-3.5 h-3.5 text-cyan-400" />
-                  <span>Verify at Programming Hero</span>
-                </a>
-              </div>
+              <a
+                href={achievement.verificationUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-2 rounded-xl border border-zinc-700 bg-zinc-900 px-4 py-2 text-xs font-mono font-semibold text-zinc-200 transition-all hover:border-cyan-400 hover:bg-zinc-800"
+              >
+                <ExternalLink className="h-3.5 w-3.5 text-cyan-400" />
+                Visit Programming Hero
+              </a>
             </div>
 
-            <h1 className="text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-white mb-3 leading-tight">
+            <h1 className="mb-3 text-3xl font-extrabold leading-tight tracking-tight sm:text-5xl lg:text-6xl">
               {achievement.title}
             </h1>
 
-            <p className="text-zinc-300 text-base sm:text-lg font-light leading-relaxed max-w-4xl mb-6">
+            <p className="mb-6 max-w-4xl text-base font-light leading-relaxed text-zinc-300 sm:text-lg">
               {achievement.subtitle}
             </p>
 
-            {/* Quick Metrics Bar */}
-            <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 pt-6 border-t border-zinc-800/80">
-              {achievement.metrics.map((m, idx) => (
-                <div key={idx} className="space-y-1">
-                  <div className="text-[11px] font-mono text-zinc-400 uppercase tracking-wider">
-                    {m.label}
-                  </div>
-                  <div className="text-base sm:text-lg font-bold font-mono text-cyan-400">
-                    {m.value}
-                  </div>
+            {/* Metrics */}
+            <div className="grid grid-cols-2 gap-4 border-t border-zinc-800/80 pt-6 sm:grid-cols-4">
+              {achievement.metrics.map((metric) => (
+                <div key={metric.label} className="space-y-1">
+                  <p className="text-[11px] font-mono uppercase tracking-wider text-zinc-400">
+                    {metric.label}
+                  </p>
+                  <p className="text-base font-bold font-mono text-cyan-400 sm:text-lg">
+                    {metric.value}
+                  </p>
                 </div>
               ))}
             </div>
           </div>
-        </div>
+        </section>
 
-        {/* Split Grid / Showcase Layout */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-          {/* Left Column: 3D Tilt Zoomable Image Frame (5 cols) */}
-          <div className="lg:col-span-6 space-y-6">
+        {/* Main Content */}
+        <div className="grid grid-cols-1 items-start gap-8 lg:grid-cols-12">
+
+          {/* Left Column */}
+          <div className="space-y-6 lg:col-span-6">
             <AchievementImageTilt
               src={achievement.image}
               alt={achievement.title}
@@ -251,44 +293,55 @@ export default async function AchievementDetailPage({
               gradient={achievement.gradient}
             />
 
-            {/* Credential Meta Card */}
-            <div className="bg-zinc-950/80 backdrop-blur-xl rounded-3xl border border-zinc-800/80 p-6 space-y-4 shadow-xl">
+            {/* Credential Information */}
+            <section className="space-y-4 rounded-3xl border border-zinc-800/80 bg-zinc-950/80 p-6 shadow-xl backdrop-blur-xl">
               <div className="flex items-center gap-2 text-xs font-mono uppercase tracking-wider text-cyan-400">
-                <FileBadge className="w-4 h-4 text-cyan-400" />
-                <span>Verification & Issuance Telemetry</span>
+                <FileBadge className="h-4 w-4" />
+                {isEnrollment
+                  ? "Enrollment Information"
+                  : "Credential Information"}
               </div>
 
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs font-mono">
-                <div className="p-3.5 rounded-2xl bg-zinc-900/60 border border-zinc-800 space-y-1">
-                  <span className="text-zinc-500 uppercase">Issuing Authority</span>
-                  <div className="text-sm font-semibold text-zinc-200">
+              <div className="grid grid-cols-1 gap-4 text-xs font-mono sm:grid-cols-2">
+
+                <div className="space-y-1 rounded-2xl border border-zinc-800 bg-zinc-900/60 p-3.5">
+                  <p className="uppercase text-zinc-500">
+                    Organization
+                  </p>
+                  <p className="text-sm font-semibold text-zinc-200">
                     {achievement.organization}
-                  </div>
+                  </p>
                 </div>
 
-                <div className="p-3.5 rounded-2xl bg-zinc-900/60 border border-zinc-800 space-y-1">
-                  <span className="text-zinc-500 uppercase">Issue Date</span>
-                  <div className="text-sm font-semibold text-zinc-200 flex items-center gap-1.5">
-                    <Calendar className="w-3.5 h-3.5 text-cyan-400" />
-                    <span>{achievement.issueDate}</span>
-                  </div>
+                <div className="space-y-1 rounded-2xl border border-zinc-800 bg-zinc-900/60 p-3.5">
+                  <p className="uppercase text-zinc-500">
+                    {isEnrollment ? "Enrollment Date" : "Issue Date"}
+                  </p>
+                  <p className="flex items-center gap-1.5 text-sm font-semibold text-zinc-200">
+                    <Calendar className="h-3.5 w-3.5 text-cyan-400" />
+                    {achievement.issueDate}
+                  </p>
                 </div>
 
                 {achievement.credentialId && (
-                  <div className="p-3.5 rounded-2xl bg-zinc-900/60 border border-zinc-800 space-y-1 sm:col-span-2">
-                    <span className="text-zinc-500 uppercase">Official Credential ID</span>
-                    <div className="text-sm font-bold text-amber-400 break-all">
+                  <div className="space-y-1 rounded-2xl border border-zinc-800 bg-zinc-900/60 p-3.5 sm:col-span-2">
+                    <p className="uppercase text-zinc-500">
+                      Credential ID
+                    </p>
+                    <p className="break-all text-sm font-bold text-amber-400">
                       {achievement.credentialId}
-                    </div>
+                    </p>
                   </div>
                 )}
 
-                <div className="p-3.5 rounded-2xl bg-zinc-900/60 border border-zinc-800 space-y-1 sm:col-span-2">
-                  <span className="text-zinc-500 uppercase">Validity Period</span>
-                  <div className="text-sm font-semibold text-emerald-400 flex items-center gap-1.5">
-                    <ShieldCheck className="w-3.5 h-3.5" />
-                    <span>{achievement.validity}</span>
-                  </div>
+                <div className="space-y-1 rounded-2xl border border-zinc-800 bg-zinc-900/60 p-3.5 sm:col-span-2">
+                  <p className="uppercase text-zinc-500">
+                    Status
+                  </p>
+                  <p className="flex items-center gap-1.5 text-sm font-semibold text-emerald-400">
+                    <ShieldCheck className="h-3.5 w-3.5" />
+                    {achievement.validity}
+                  </p>
                 </div>
               </div>
 
@@ -296,82 +349,96 @@ export default async function AchievementDetailPage({
                 href={achievement.verificationUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-full py-3 rounded-xl font-bold text-xs text-white bg-indigo-600 hover:bg-indigo-500 transition-all flex items-center justify-center gap-2 shadow-md cursor-pointer"
+                className="flex w-full items-center justify-center gap-2 rounded-xl bg-indigo-600 py-3 text-xs font-bold text-white shadow-md transition-all hover:bg-indigo-500"
               >
-                <ExternalLink className="w-4 h-4" />
-                <span>Verify Credential on Official Portal</span>
+                <ExternalLink className="h-4 w-4" />
+                Visit Official Programming Hero Portal
               </a>
-            </div>
+            </section>
           </div>
 
-          {/* Right Column: Case Study Narrative, Milestones & Curriculum Scope (6 cols) */}
-          <div className="lg:col-span-6 space-y-8">
-            {/* Overview Card */}
-            <div className="bg-zinc-950/80 backdrop-blur-xl rounded-3xl border border-zinc-800/80 p-6 sm:p-8 space-y-4 shadow-xl">
+          {/* Right Column */}
+          <div className="space-y-8 lg:col-span-6">
+
+            {/* Overview */}
+            <section className="space-y-4 rounded-3xl border border-zinc-800/80 bg-zinc-950/80 p-6 shadow-xl backdrop-blur-xl sm:p-8">
               <div className="flex items-center gap-2 text-xs font-mono uppercase tracking-wider text-amber-400">
-                <Award className="w-4 h-4 text-amber-400" />
-                <span>Honor Background & Evaluation Criteria</span>
+                <Award className="h-4 w-4" />
+                {isEnrollment
+                  ? "Learning Journey"
+                  : "Achievement Background"}
               </div>
-              <h2 className="text-2xl font-bold text-white tracking-tight">
-                About This Credential
+
+              <h2 className="text-2xl font-bold tracking-tight text-white">
+                {isEnrollment
+                  ? "About This Learning Journey"
+                  : "About This Credential"}
               </h2>
-              <p className="text-zinc-300 text-sm sm:text-base font-light leading-relaxed">
+
+              <p className="text-sm font-light leading-relaxed text-zinc-300 sm:text-base">
                 {achievement.description}
               </p>
-            </div>
+            </section>
 
-            {/* Key Milestones */}
-            <div className="bg-zinc-950/80 backdrop-blur-xl rounded-3xl border border-zinc-800/80 p-6 sm:p-8 space-y-5 shadow-xl">
+            {/* Milestones */}
+            <section className="space-y-5 rounded-3xl border border-zinc-800/80 bg-zinc-950/80 p-6 shadow-xl backdrop-blur-xl sm:p-8">
               <div className="flex items-center gap-2 text-xs font-mono uppercase tracking-wider text-emerald-400">
-                <ShieldCheck className="w-4 h-4 text-emerald-400" />
-                <span>Milestone Achievements</span>
+                <ShieldCheck className="h-4 w-4" />
+                {isEnrollment ? "Learning Milestones" : "Key Milestones"}
               </div>
-              <h2 className="text-2xl font-bold text-white tracking-tight">
-                Demonstrated Competencies
+
+              <h2 className="text-2xl font-bold tracking-tight text-white">
+                {isEnrollment
+                  ? "My Learning Goals"
+                  : "Demonstrated Competencies"}
               </h2>
 
               <div className="space-y-3">
-                {achievement.milestones.map((milestone, idx) => (
+                {achievement.milestones.map((milestone) => (
                   <div
-                    key={idx}
-                    className="p-4 rounded-2xl bg-zinc-900/60 border border-zinc-800/80 flex items-start gap-3"
+                    key={milestone}
+                    className="flex items-start gap-3 rounded-2xl border border-zinc-800/80 bg-zinc-900/60 p-4"
                   >
-                    <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" />
-                    <span className="text-xs sm:text-sm text-zinc-300 font-light leading-relaxed">
+                    <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-emerald-400" />
+                    <span className="text-xs font-light leading-relaxed text-zinc-300 sm:text-sm">
                       {milestone}
                     </span>
                   </div>
                 ))}
               </div>
-            </div>
+            </section>
 
-            {/* Curriculum Scope */}
-            <div className="bg-zinc-950/80 backdrop-blur-xl rounded-3xl border border-zinc-800/80 p-6 sm:p-8 space-y-5 shadow-xl">
+            {/* Technical Scope */}
+            <section className="space-y-5 rounded-3xl border border-zinc-800/80 bg-zinc-950/80 p-6 shadow-xl backdrop-blur-xl sm:p-8">
               <div className="flex items-center gap-2 text-xs font-mono uppercase tracking-wider text-cyan-400">
-                <Layers className="w-4 h-4 text-cyan-400" />
-                <span>Technical Scope Verified ({achievement.scope.length} Domains)</span>
+                <Layers className="h-4 w-4" />
+                {isEnrollment
+                  ? "Learning Focus"
+                  : `Technical Scope (${achievement.scope.length} Domains)`}
               </div>
-              <h2 className="text-2xl font-bold text-white tracking-tight">
-                Curriculum Scope & Tech Stack
+
+              <h2 className="text-2xl font-bold tracking-tight text-white">
+                {isEnrollment
+                  ? "Areas of Development"
+                  : "Curriculum Scope & Tech Stack"}
               </h2>
 
               <div className="flex flex-wrap gap-2.5">
-                {achievement.scope.map((tech) => (
+                {achievement.scope.map((item) => (
                   <div
-                    key={tech}
-                    className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-zinc-900/80 border border-zinc-800 hover:border-cyan-500/40 text-cyan-300 text-xs font-mono transition-colors shadow-xs"
+                    key={item}
+                    className="inline-flex items-center gap-1.5 rounded-xl border border-zinc-800 bg-zinc-900/80 px-3.5 py-2 text-xs font-mono text-cyan-300 shadow-xs transition-colors hover:border-cyan-500/40"
                   >
-                    <Sparkles className="w-3 h-3 text-cyan-400" />
-                    <span>{tech}</span>
+                    <Sparkles className="h-3 w-3 text-cyan-400" />
+                    {item}
                   </div>
                 ))}
               </div>
-            </div>
+            </section>
           </div>
         </div>
       </div>
 
-      {/* Footer */}
       <Footer />
     </main>
   );

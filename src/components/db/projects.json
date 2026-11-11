@@ -1,82 +1,82 @@
 [
   {
-  "id": 1,
-  "title": "Flixora - AI Movie Recommendation & Streaming Platform",
-  "description": "A state-of-the-art hybrid entertainment platform that unifies Subscription Video on Demand (SVOD) streaming with physical cinema hall ticket reservations, delivering a seamless experience for digital streaming and real-world movie experiences.",
-  "architecture": "Built with a hybrid full-stack architecture using Next.js, React, Express.js, MongoDB, Better Auth, Stripe, and Google OAuth. The platform uses MongoDB atomic operations for real-time seat locking and automatic expiration, while flexible aggregation pipelines unify booking records across guest and authenticated users. Stripe powers both recurring streaming subscriptions and cinema ticket purchases, with digital QR-coded PDF entry passes generated after successful reservations.",
-  "tech": [
-    "Next.js",
-    "React",
-    "Tailwind CSS",
-    "MongoDB",
-    "Express.js",
-    "Better Auth",
-    "Stripe",
-    "Google OAuth",
-    "Vercel",
-    "Zod"
-  ],
-  "tags": [
-    "Next.js",
-    "React",
-    "Tailwind CSS",
-    "MongoDB",
-    "Express.js",
-    "Better Auth",
-    "Stripe",
-    "Google OAuth",
-    "Vercel",
-    "Zod"
-  ],
-  "github": "#",
-  "githubUrl": "#",
-  "live": "https://flixora-client.vercel.app/",
-  "liveUrl": "https://flixora-client.vercel.app/",
-  "image": "https://i.ibb.co.com/Ndjcw3yM/Screenshot-2026-09-19-150750.png",
-  "features": [
-    "Hybrid SVOD streaming and physical cinema ticket reservation system",
-    "10-minute atomic MongoDB seat-locking mechanism to prevent double-booking",
-    "Automatic seat-lock expiration and reservation lifecycle management",
-    "Unified ticket resolution across guest checkout and authenticated user collections",
-    "User ID and email-based booking aggregation with duplicate prevention",
-    "Stripe Checkout integration for streaming subscriptions and cinema ticket purchases",
-    "Digital QR-coded PDF cinema entry pass generation",
-    "Google OAuth authentication with Better Auth",
-    "Movie discovery, filtering, watch history, and personalized recommendations",
-    "Subscription-based streaming access with multiple membership plans"
-  ],
-  "challenges": [
-    {
-      "title": "Real-Time Seat Reservation & Race Conditions",
-      "challenge": "Preventing double-booking when multiple users select the same cinema seat simultaneously.",
-      "solution": "Implemented a 10-minute atomic seat-locking mechanism in MongoDB with automatic expiration timers to temporarily reserve seats and prevent concurrent bookings."
-    },
-    {
-      "title": "Unified Ticket Resolution Across Collections",
-      "challenge": "User booking data was fragmented across guest checkouts and separate database collections.",
-      "solution": "Engineered a flexible API aggregation pipeline that matches records using userId and userEmail, deduplicates booking data, and serves unified digital ticket passes."
-    },
-    {
-      "title": "Hybrid Architecture: SVOD + Cinema Booking",
-      "challenge": "Combining recurring video subscriptions with one-time physical cinema ticket purchases within a single platform.",
-      "solution": "Built a dual Stripe checkout architecture that handles streaming subscriptions and cinema ticket payments while generating digital QR-coded PDF entry passes."
-    }
-  ],
-  "futureEnhancements": [
-    {
-      "title": "Real-Time WebSocket Seat Syncing",
-      "description": "Upgrade seat availability synchronization from HTTP polling to WebSockets using Socket.IO for instant, sub-second seat updates across all connected users."
-    },
-    {
-      "title": "Mobile App & Offline Downloads",
-      "description": "Build a Progressive Web App (PWA) or React Native application supporting offline video downloads for on-the-go streaming."
-    },
-    {
-      "title": "Local Payment Gateway Integrations",
-      "description": "Expand payment options beyond Stripe by integrating popular local payment gateways such as bKash, Nagad, and SSLCommerz alongside Apple Pay and Google Pay."
-    }
-  ]
-},
+    "id": 1,
+    "title": "Flixora - AI Movie Recommendation & Streaming Platform",
+    "description": "A state-of-the-art hybrid entertainment platform that unifies Subscription Video on Demand (SVOD) streaming with physical cinema hall ticket reservations, delivering a seamless experience for digital streaming and real-world movie experiences.",
+    "architecture": "Built with a hybrid full-stack architecture using Next.js, React, Express.js, MongoDB, Better Auth, Stripe, and Google OAuth. The platform uses MongoDB atomic operations for real-time seat locking and automatic expiration, while flexible aggregation pipelines unify booking records across guest and authenticated users. Stripe powers both recurring streaming subscriptions and cinema ticket purchases, with digital QR-coded PDF entry passes generated after successful reservations.",
+    "tech": [
+      "Next.js",
+      "React",
+      "Tailwind CSS",
+      "MongoDB",
+      "Express.js",
+      "Better Auth",
+      "Stripe",
+      "Google OAuth",
+      "Vercel",
+      "Zod"
+    ],
+    "tags": [
+      "Next.js",
+      "React",
+      "Tailwind CSS",
+      "MongoDB",
+      "Express.js",
+      "Better Auth",
+      "Stripe",
+      "Google OAuth",
+      "Vercel",
+      "Zod"
+    ],
+    "github": "#",
+    "githubUrl": "#",
+    "live": "https://flixora-client.vercel.app/",
+    "liveUrl": "https://flixora-client.vercel.app/",
+    "image": "https://i.ibb.co.com/Xrwgftyt/Flixora-AI-Streaming-Showcase.png",
+    "features": [
+      "Hybrid SVOD streaming and physical cinema ticket reservation system",
+      "10-minute atomic MongoDB seat-locking mechanism to prevent double-booking",
+      "Automatic seat-lock expiration and reservation lifecycle management",
+      "Unified ticket resolution across guest checkout and authenticated user collections",
+      "User ID and email-based booking aggregation with duplicate prevention",
+      "Stripe Checkout integration for streaming subscriptions and cinema ticket purchases",
+      "Digital QR-coded PDF cinema entry pass generation",
+      "Google OAuth authentication with Better Auth",
+      "Movie discovery, filtering, watch history, and personalized recommendations",
+      "Subscription-based streaming access with multiple membership plans"
+    ],
+    "challenges": [
+      {
+        "title": "Real-Time Seat Reservation & Race Conditions",
+        "challenge": "Preventing double-booking when multiple users select the same cinema seat simultaneously.",
+        "solution": "Implemented a 10-minute atomic seat-locking mechanism in MongoDB with automatic expiration timers to temporarily reserve seats and prevent concurrent bookings."
+      },
+      {
+        "title": "Unified Ticket Resolution Across Collections",
+        "challenge": "User booking data was fragmented across guest checkouts and separate database collections.",
+        "solution": "Engineered a flexible API aggregation pipeline that matches records using userId and userEmail, deduplicates booking data, and serves unified digital ticket passes."
+      },
+      {
+        "title": "Hybrid Architecture: SVOD + Cinema Booking",
+        "challenge": "Combining recurring video subscriptions with one-time physical cinema ticket purchases within a single platform.",
+        "solution": "Built a dual Stripe checkout architecture that handles streaming subscriptions and cinema ticket payments while generating digital QR-coded PDF entry passes."
+      }
+    ],
+    "futureEnhancements": [
+      {
+        "title": "Real-Time WebSocket Seat Syncing",
+        "description": "Upgrade seat availability synchronization from HTTP polling to WebSockets using Socket.IO for instant, sub-second seat updates across all connected users."
+      },
+      {
+        "title": "Mobile App & Offline Downloads",
+        "description": "Build a Progressive Web App (PWA) or React Native application supporting offline video downloads for on-the-go streaming."
+      },
+      {
+        "title": "Local Payment Gateway Integrations",
+        "description": "Expand payment options beyond Stripe by integrating popular local payment gateways such as bKash, Nagad, and SSLCommerz alongside Apple Pay and Google Pay."
+      }
+    ]
+  },
   {
     "id": 2,
     "title": "RecipeHub - Recipe Sharing Platform",
@@ -108,7 +108,7 @@
     "githubUrl": "https://github.com/islammdsohan603/recipe_web_site_client_code",
     "live": "https://recipehub-roan.vercel.app/",
     "liveUrl": "https://recipehub-roan.vercel.app/",
-    "image": "https://i.ibb.co.com/zWF3vctk/recpe.png",
+    "image": "https://i.ibb.co.com/xN5w3FC/Recipe-Hub-Culinary-Journey-Laptop-Showcase.png",
     "features": [
       "Role-based RBAC authentication for Users and Administrators",
       "Create, edit, delete, and manage personal recipe repositories",
@@ -147,7 +147,7 @@
     "githubUrl": "https://github.com/islammdsohan603/job-portal-website",
     "live": "https://jobswebsite-sooty.vercel.app/",
     "liveUrl": "https://jobswebsite-sooty.vercel.app/",
-    "image": "https://i.ibb.co.com/JWf634Sy/jobs.png",
+    "image": "https://i.ibb.co.com/cSQMbyJ5/Hire-Loop-Futuristic-Job-Search-Hub.png",
     "features": [
       "Dual recruiter and applicant authorization profiles",
       "Post, edit, and archive dynamic job listings",
@@ -162,23 +162,13 @@
     "title": "Programming Courses Platform",
     "description": "A modern, responsive e-learning platform providing structured programming courses, interactive code snippets, module tracking, and seamless course exploration.",
     "architecture": "Engineered for maximum frontend responsiveness using Next.js, React, and Tailwind CSS. Employs lightweight client component state trees and pre-rendered SSG layouts for immediate page transitions.",
-    "tech": [
-      "Next.js",
-      "React",
-      "Tailwind CSS",
-      "JavaScript"
-    ],
-    "tags": [
-      "Next.js",
-      "React",
-      "Tailwind CSS",
-      "JavaScript"
-    ],
+    "tech": ["Next.js", "React", "Tailwind CSS", "JavaScript"],
+    "tags": ["Next.js", "React", "Tailwind CSS", "JavaScript"],
     "github": "https://github.com/islammdsohan603/progrmming-curses-website",
     "githubUrl": "https://github.com/islammdsohan603/progrmming-curses-website",
     "live": "https://programing-curors.vercel.app/",
     "liveUrl": "https://programing-curors.vercel.app/",
-    "image": "https://i.ibb.co.com/C3RdWVLh/edubangla.png",
+    "image": "https://i.ibb.co.com/Wv1VWHSz/Edu-Bangla-3-D-Portfolio-Showcase.png",
     "features": [
       "Comprehensive course catalog with topic categorization",
       "Detailed course curriculum breakdown and instructor profiles",
@@ -211,7 +201,7 @@
     "githubUrl": "https://github.com/islammdsohan603/Doctor_Appointment-_Manager",
     "live": "https://doctor-appointment-dusky-chi.vercel.app/",
     "liveUrl": "https://doctor-appointment-dusky-chi.vercel.app/",
-    "image": "https://i.ibb.co.com/fzw3dSqR/medprecion.png",
+    "image": "https://i.ibb.co.com/m59vQYMC/Med-Precision-3-D-Healthcare-Dashboard.png",
     "features": [
       "Doctor specialty directory with availability schedule view",
       "Interactive appointment calendar booking system",
