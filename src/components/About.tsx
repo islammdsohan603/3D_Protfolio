@@ -323,7 +323,7 @@ export default function About() {
                 <p className="text-slate-600 dark:text-zinc-300 text-xs sm:text-sm md:text-base leading-relaxed font-light">
                   Complementing this formal rigor, I actively serve as a{" "}
                   <strong className="text-emerald-600 dark:text-emerald-400 font-medium">
-                    Full-Stack Developer Intern at Cyber Bit Byte
+                    Software Developer at Cyber Bit Byte
                   </strong>
                   . In this active production role, I engineer scalable, high-availability web systems,
                   dynamic editorial portals, and optimized RESTful services powered by Next.js 16 App
