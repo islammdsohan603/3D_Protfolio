@@ -44,11 +44,11 @@ export default function CurrentWorkSection() {
       <div className="absolute inset-0 -z-10 pointer-events-none overflow-hidden">
         <ServerCluster3D />
         {/* Section vignette */}
-        <div className="absolute inset-0 bg-gradient-to-b from-slate-100/68 via-slate-100/18 to-slate-100/72 dark:from-zinc-950/68 dark:via-zinc-950/18 dark:to-zinc-950/78 pointer-events-none" />
+        <div className="absolute inset-0 bg-linear-to-b from-slate-100/68 via-slate-100/18 to-slate-100/72 dark:from-zinc-950/68 dark:via-zinc-950/18 dark:to-zinc-950/78 pointer-events-none" />
       </div>
 
       {/* Retained CSS Sci-Fi Glow Backdrop (complements particle layer) */}
-      <div className="absolute top-1/3 left-1/4 w-[600px] h-[400px] bg-gradient-to-br from-cyan-500/10 via-indigo-500/10 to-purple-500/5 blur-[140px] pointer-events-none rounded-full" />
+      <div className="absolute top-1/3 left-1/4 w-[600px] h-[400px] bg-linear-to-br from-cyan-500/10 via-indigo-500/10 to-purple-500/5 blur-[140px] pointer-events-none rounded-full" />
       <div className="absolute bottom-10 right-10 w-96 h-96 bg-emerald-500/5 rounded-full blur-3xl pointer-events-none" />
 
       <div className="w-11/12 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
@@ -71,13 +71,13 @@ export default function CurrentWorkSection() {
         {/* Main Bento Spotlight Experience Card */}
         <ScrollReveal direction="up" delay={0.1} className="relative rounded-3xl bg-white/90 dark:bg-zinc-900/60 border border-slate-200/90 dark:border-zinc-800/90 backdrop-blur-2xl p-6 sm:p-10 shadow-xl dark:shadow-2xl overflow-hidden group transition-colors duration-300">
           {/* Ambient Card Border Torch Effect */}
-          <div className="absolute -inset-px rounded-3xl bg-gradient-to-r from-cyan-500/20 via-indigo-500/20 to-purple-500/20 opacity-0 group-hover:opacity-100 transition-opacity duration-700 pointer-events-none" />
+          <div className="absolute -inset-px rounded-3xl bg-linear-to-r from-cyan-500/20 via-indigo-500/20 to-purple-500/20 opacity-0 group-hover:opacity-100 transition-opacity duration-700 pointer-events-none" />
 
           {/* Card Top Banner Header */}
           <div className="flex flex-wrap items-center justify-between gap-4 mb-8 pb-6 border-b border-slate-200 dark:border-white/10 relative z-10">
             <div className="flex items-center gap-4">
               {/* Company Logo Badge */}
-              <div className="w-14 h-14 rounded-2xl bg-gradient-to-br from-cyan-500/20 via-indigo-500/20 to-purple-500/20 border border-cyan-500/40 flex items-center justify-center text-cyan-600 dark:text-cyan-300 shadow-[0_0_20px_rgba(0,242,254,0.25)] shrink-0">
+              <div className="w-14 h-14 rounded-2xl bg-linear-to-br from-cyan-500/20 via-indigo-500/20 to-purple-500/20 border border-cyan-500/40 flex items-center justify-center text-cyan-600 dark:text-cyan-300 shadow-[0_0_20px_rgba(0,242,254,0.25)] shrink-0">
                 <Building2 className="w-7 h-7" />
               </div>
 
@@ -95,7 +95,7 @@ export default function CurrentWorkSection() {
 
                 <div className="flex flex-wrap items-center gap-4 text-xs font-mono text-slate-500 dark:text-zinc-400 mt-1">
                   <span className="text-cyan-600 dark:text-cyan-400 font-semibold flex items-center gap-1">
-                    <Briefcase className="w-3.5 h-3.5" /> Full-Stack Developer Intern
+                    <Briefcase className="w-3.5 h-3.5" /> Software Developer
                   </span>
                   <span className="flex items-center gap-1 text-slate-500 dark:text-zinc-400">
                     <Calendar className="w-3.5 h-3.5 text-slate-400 dark:text-zinc-500" /> August 2026 - November 2026 (2026)
