@@ -8,7 +8,8 @@ import Image from "next/image";
 import { ScrollReveal, ScrollRevealStagger, ScrollRevealItem } from "./ui/ScrollReveal";
 import { useLenis } from "lenis/react";
 
-const RESUME_DOWNLOAD_URL = "https://drive.google.com/uc?export=download&id=1gg2hVewdNubgbXD7JEXdMLieLW3hXG0s";
+const RESUME_DOWNLOAD_URL =
+  "https://drive.google.com/uc?export=download&id=17cX-bWnVJFTOYEPWpdND54HpVUAUDrjX";
 
 const ROLES = [
   "Full-Stack Web Developer",

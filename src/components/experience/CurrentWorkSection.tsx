@@ -98,7 +98,7 @@ export default function CurrentWorkSection() {
                     <Briefcase className="w-3.5 h-3.5" /> Full-Stack Developer Intern
                   </span>
                   <span className="flex items-center gap-1 text-slate-500 dark:text-zinc-400">
-                    <Calendar className="w-3.5 h-3.5 text-slate-400 dark:text-zinc-500" /> Active Role (2026)
+                    <Calendar className="w-3.5 h-3.5 text-slate-400 dark:text-zinc-500" /> August 2026 - November 2026 (2026)
                   </span>
                   <span className="flex items-center gap-1 text-slate-500 dark:text-zinc-400">
                     <MapPin className="w-3.5 h-3.5 text-slate-400 dark:text-zinc-500" /> Remote / Production Team

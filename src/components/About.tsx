@@ -48,23 +48,14 @@ const STATS: StatCard[] = [
   },
   {
     label: "Active Production",
-    value: "Full-Stack Intern",
+    value: "Software Developer",
     subtext: "Cyber Bit Byte (Live Platforms)",
     icon: Briefcase,
     gradient: "from-emerald-400 to-teal-600",
-    tag: "Production Engineering",
+    tag: "Software Development",
     accentColor: "#10b981",
   },
-  {
-    label: "Verified Honors",
-    value: "Blackbelt Developer",
-    subtext: "Programming Hero (Batch 13)",
-    icon: ShieldCheck,
-    gradient: "from-amber-400 to-yellow-500",
-    tag: "Top Distinction Graduate",
-    accentColor: "#f59e0b",
-  },
-  {
+  { 
     label: "Architecture Stack",
     value: "Next.js & MERN",
     subtext: "App Router, TS, Node, Mongo",
@@ -228,7 +219,7 @@ function ProfileCard() {
             </div>
 
             {/* Cinematic vignette */}
-            <div className="absolute inset-0 bg-gradient-to-t from-slate-900/80 dark:from-zinc-950 via-transparent to-transparent opacity-85 pointer-events-none" />
+            <div className="absolute inset-0 bg-linear-to-t from-slate-900/80 dark:from-zinc-950 via-transparent to-transparent opacity-85 pointer-events-none" />
 
             {/* Bottom name card */}
             <div
